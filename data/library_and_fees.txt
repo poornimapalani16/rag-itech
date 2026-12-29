@@ -1,0 +1,5 @@
+Library
+Undergraduate students may borrow 4 books for 14 days. The late fine is Rs. 5 per book per day. A lost book costs twice its current price.
+
+Fees
+Tuition fees are due by 15 July for the odd semester and 15 December for the even semester. A late fee of Rs. 100 per day applies, up to a maximum of Rs. 3000.
